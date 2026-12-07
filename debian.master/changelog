@@ -1,6 +1,6 @@
-linux (6.12.120-0000001.202612012234) noble; urgency=low
+linux (6.12.121-0000001.202612071815) noble; urgency=low
 
-  Mainline build at commit: v6.12.120
+  Mainline build at commit: v6.12.121
 
- -- Bastiaan Welmers <bastiaan@welmers.net>  Tue, 01 Dec 2026 22:34:18 +0100
+ -- Bastiaan Welmers <bastiaan@welmers.net>  Mon, 07 Dec 2026 18:15:58 +0100
 
