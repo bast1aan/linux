@@ -1,6 +1,6 @@
-linux (6.1.188-0000001.202609181942) noble; urgency=low
+linux (6.1.195-0000001.202612142053) jammy; urgency=low
 
-  Mainline build at commit: v6.1.188
+  Mainline build at commit: v6.1.195
 
- -- Bastiaan Welmers <bastiaan@welmers.net>  Fri, 18 Sep 2026 19:42:38 +0200
+ -- Bastiaan Welmers <bastiaan@welmers.net>  Mon, 14 Dec 2026 20:53:46 +0100
 
